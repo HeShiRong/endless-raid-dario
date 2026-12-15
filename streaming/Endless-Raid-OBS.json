@@ -1,0 +1,152 @@
+{
+  "current_scene": "Endless Raid",
+  "current_program_scene": "Endless Raid",
+  "scene_order": [
+    {
+      "name": "Endless Raid"
+    }
+  ],
+  "name": "Endless Raid - Twitch",
+  "sources": [
+    {
+      "prev_ver": 536870912,
+      "name": "Live game + QR",
+      "uuid": "8a130dba-76e9-4e01-af9b-6c3ac386b952",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "is_local_file": false,
+        "url": "https://endless-raid.true-spool-8420.chatgpt.site/",
+        "width": 1280,
+        "height": 720,
+        "fps_custom": true,
+        "fps": 30,
+        "css": "\nbody{margin:0;overflow:hidden;pointer-events:none}\n.topbar nav>*{display:none!important}\n.topbar nav{display:flex;align-items:center;gap:19px;color:#ffcf65;font:14px Arcade,monospace;letter-spacing:-.4px}\n.topbar nav::before{content:'PHASE I   1,001';text-shadow:0 2px #513220}\n.topbar nav::after{content:'PHASE II   5,000';color:#e99dfa;border-left:3px solid #48435f;padding-left:22px;text-shadow:0 2px #502f6a}\n#player{display:flex;position:relative;align-items:flex-start;justify-content:center;gap:10px;background:#ffcc53;padding:0 0 0 18px}\n#player::before{background:linear-gradient(115deg,#362237,#211d32 76%);box-shadow:inset 0 3px #674037,inset 0 -3px #140e21}\n#player>*{display:none!important}\n#player>.profile{display:flex!important;flex-direction:column;align-items:flex-start;gap:10px;justify-content:center;width:173px;flex:none;position:absolute;left:17px;top:0;height:100%;padding-top:24px}\n#player>.profile>*{display:none!important}\n#player>.profile::before{content:'JOIN THE\\A RAID';white-space:pre;letter-spacing:-1px;color:#ffda68;text-shadow:0 3px #824121,0 5px #110e1c;font:20px/1.3 Arcade,monospace}\n#player>.profile::after{content:'Sign in with ChatGPT';font:600 14px/1.4 system-ui,sans-serif;color:#fff8f0}\n#player>#join,#player>button.primary,#player>button.secondary{display:block!important;position:absolute;left:18px;top:22px;height:22px;min-height:0;line-height:22px;width:161px;padding:0;background:none;box-shadow:none;clip-path:none;text-align:left;color:#85f1c8;letter-spacing:0;font-size:0}\n#player>button>*{display:none!important}\n#player>button::before{content:'SCAN TO PLAY';font:11px Arcade,monospace}\n#player::after{content:'';position:absolute;right:137px;top:20px;width:3px;height:3px;background:#fff;box-shadow:12px 12px #000,15px 12px #000,18px 12px #000,21px 12px #000,24px 12px #000,27px 12px #000,30px 12px #000,39px 12px #000,45px 12px #000,51px 12px #000,60px 12px #000,63px 12px #000,69px 12px #000,72px 12px #000,78px 12px #000,81px 12px #000,90px 12px #000,93px 12px #000,96px 12px #000,99px 12px #000,102px 12px #000,105px 12px #000,108px 12px #000,12px 15px #000,30px 15px #000,48px 15px #000,51px 15px #000,54px 15px #000,57px 15px #000,60px 15px #000,63px 15px #000,78px 15px #000,90px 15px #000,108px 15px #000,12px 18px #000,18px 18px #000,21px 18px #000,24px 18px #000,30px 18px #000,36px 18px #000,42px 18px #000,48px 18px #000,51px 18px #000,60px 18px #000,63px 18px #000,66px 18px #000,69px 18px #000,72px 18px #000,75px 18px #000,90px 18px #000,96px 18px #000,99px 18px #000,102px 18px #000,108px 18px #000,12px 21px #000,18px 21px #000,21px 21px #000,24px 21px #000,30px 21px #000,36px 21px #000,45px 21px #000,54px 21px #000,60px 21px #000,69px 21px #000,72px 21px #000,78px 21px #000,84px 21px #000,90px 21px #000,96px 21px #000,99px 21px #000,102px 21px #000,108px 21px #000,12px 24px #000,18px 24px #000,21px 24px #000,24px 24px #000,30px 24px #000,36px 24px #000,39px 24px #000,48px 24px #000,51px 24px #000,57px 24px #000,66px 24px #000,75px 24px #000,78px 24px #000,81px 24px #000,84px 24px #000,90px 24px #000,96px 24px #000,99px 24px #000,102px 24px #000,108px 24px #000,12px 27px #000,30px 27px #000,36px 27px #000,39px 27px #000,45px 27px #000,51px 27px #000,54px 27px #000,57px 27px #000,60px 27px #000,72px 27px #000,84px 27px #000,90px 27px #000,108px 27px #000,12px 30px #000,15px 30px #000,18px 30px #000,21px 30px #000,24px 30px #000,27px 30px #000,30px 30px #000,36px 30px #000,42px 30px #000,48px 30px #000,54px 30px #000,60px 30px #000,66px 30px #000,72px 30px #000,78px 30px #000,84px 30px #000,90px 30px #000,93px 30px #000,96px 30px #000,99px 30px #000,102px 30px #000,105px 30px #000,108px 30px #000,36px 33px #000,54px 33px #000,57px 33px #000,66px 33px #000,75px 33px #000,78px 33px #000,12px 36px #000,18px 36px #000,21px 36px #000,24px 36px #000,27px 36px #000,30px 36px #000,39px 36px #000,45px 36px #000,51px 36px #000,54px 36px #000,57px 36px #000,63px 36px #000,78px 36px #000,84px 36px #000,90px 36px #000,93px 36px #000,96px 36px #000,99px 36px #000,102px 36px #000,15px 39px #000,18px 39px #000,24px 39px #000,33px 39px #000,39px 39px #000,42px 39px #000,45px 39px #000,48px 39px #000,60px 39px #000,69px 39px #000,75px 39px #000,78px 39px #000,81px 39px #000,90px 39px #000,93px 39px #000,99px 39px #000,102px 39px #000,105px 39px #000,108px 39px #000,27px 42px #000,30px 42px #000,33px 42px #000,45px 42px #000,48px 42px #000,57px 42px #000,66px 42px #000,84px 42px #000,90px 42px #000,96px 42px #000,102px 42px #000,12px 45px #000,21px 45px #000,24px 45px #000,42px 45px #000,48px 45px #000,54px 45px #000,57px 45px #000,72px 45px #000,75px 45px #000,78px 45px #000,96px 45px #000,99px 45px #000,102px 45px #000,12px 48px #000,18px 48px #000,21px 48px #000,27px 48px #000,30px 48px #000,36px 48px #000,48px 48px #000,57px 48px #000,66px 48px #000,78px 48px #000,81px 48px #000,87px 48px #000,93px 48px #000,96px 48px #000,99px 48px #000,108px 48px #000,18px 51px #000,24px 51px #000,27px 51px #000,33px 51px #000,39px 51px #000,51px 51px #000,54px 51px #000,57px 51px #000,60px 51px #000,72px 51px #000,75px 51px #000,81px 51px #000,90px 51px #000,99px 51px #000,102px 51px #000,105px 51px #000,108px 51px #000,12px 54px #000,18px 54px #000,24px 54px #000,27px 54px #000,30px 54px #000,33px 54px #000,36px 54px #000,45px 54px #000,48px 54px #000,51px 54px #000,63px 54px #000,66px 54px #000,69px 54px #000,84px 54px #000,87px 54px #000,90px 54px #000,96px 54px #000,102px 54px #000,105px 54px #000,12px 57px #000,15px 57px #000,21px 57px #000,24px 57px #000,27px 57px #000,33px 57px #000,36px 57px #000,45px 57px #000,54px 57px #000,60px 57px #000,66px 57px #000,69px 57px #000,72px 57px #000,75px 57px #000,78px 57px #000,84px 57px #000,87px 57px #000,90px 57px #000,93px 57px #000,102px 57px #000,15px 60px #000,18px 60px #000,30px 60px #000,33px 60px #000,39px 60px #000,48px 60px #000,51px 60px #000,54px 60px #000,60px 60px #000,63px 60px #000,69px 60px #000,84px 60px #000,87px 60px #000,93px 60px #000,96px 60px #000,99px 60px #000,108px 60px #000,12px 63px #000,18px 63px #000,21px 63px #000,24px 63px #000,39px 63px #000,45px 63px #000,48px 63px #000,51px 63px #000,60px 63px #000,63px 63px #000,69px 63px #000,72px 63px #000,81px 63px #000,90px 63px #000,93px 63px #000,99px 63px #000,102px 63px #000,105px 63px #000,108px 63px #000,12px 66px #000,18px 66px #000,30px 66px #000,33px 66px #000,36px 66px #000,39px 66px #000,45px 66px #000,51px 66px #000,57px 66px #000,60px 66px #000,63px 66px #000,72px 66px #000,75px 66px #000,84px 66px #000,93px 66px #000,96px 66px #000,102px 66px #000,12px 69px #000,21px 69px #000,24px 69px #000,33px 69px #000,36px 69px #000,39px 69px #000,48px 69px #000,51px 69px #000,54px 69px #000,63px 69px #000,66px 69px #000,75px 69px #000,78px 69px #000,87px 69px #000,93px 69px #000,96px 69px #000,99px 69px #000,102px 69px #000,105px 69px #000,12px 72px #000,15px 72px #000,21px 72px #000,24px 72px #000,30px 72px #000,36px 72px #000,48px 72px #000,57px 72px #000,60px 72px #000,69px 72px #000,78px 72px #000,87px 72px #000,93px 72px #000,96px 72px #000,99px 72px #000,105px 72px #000,108px 72px #000,12px 75px #000,27px 75px #000,33px 75px #000,45px 75px #000,48px 75px #000,51px 75px #000,54px 75px #000,57px 75px #000,66px 75px #000,78px 75px #000,81px 75px #000,87px 75px #000,90px 75px #000,102px 75px #000,108px 75px #000,12px 78px #000,18px 78px #000,21px 78px #000,27px 78px #000,30px 78px #000,33px 78px #000,45px 78px #000,48px 78px #000,54px 78px #000,57px 78px #000,60px 78px #000,72px 78px #000,75px 78px #000,78px 78px #000,87px 78px #000,93px 78px #000,96px 78px #000,105px 78px #000,12px 81px #000,24px 81px #000,27px 81px #000,33px 81px #000,39px 81px #000,42px 81px #000,48px 81px #000,51px 81px #000,54px 81px #000,57px 81px #000,69px 81px #000,72px 81px #000,75px 81px #000,78px 81px #000,81px 81px #000,87px 81px #000,96px 81px #000,102px 81px #000,108px 81px #000,12px 84px #000,18px 84px #000,21px 84px #000,24px 84px #000,27px 84px #000,30px 84px #000,36px 84px #000,42px 84px #000,51px 84px #000,57px 84px #000,60px 84px #000,63px 84px #000,69px 84px #000,78px 84px #000,84px 84px #000,87px 84px #000,90px 84px #000,93px 84px #000,96px 84px #000,99px 84px #000,36px 87px #000,39px 87px #000,60px 87px #000,66px 87px #000,69px 87px #000,72px 87px #000,75px 87px #000,78px 87px #000,84px 87px #000,96px 87px #000,102px 87px #000,108px 87px #000,12px 90px #000,15px 90px #000,18px 90px #000,21px 90px #000,24px 90px #000,27px 90px #000,30px 90px #000,42px 90px #000,48px 90px #000,54px 90px #000,57px 90px #000,60px 90px #000,66px 90px #000,72px 90px #000,75px 90px #000,78px 90px #000,81px 90px #000,84px 90px #000,90px 90px #000,96px 90px #000,102px 90px #000,12px 93px #000,30px 93px #000,36px 93px #000,39px 93px #000,48px 93px #000,57px 93px #000,60px 93px #000,75px 93px #000,81px 93px #000,84px 93px #000,96px 93px #000,99px 93px #000,102px 93px #000,12px 96px #000,18px 96px #000,21px 96px #000,24px 96px #000,30px 96px #000,36px 96px #000,39px 96px #000,66px 96px #000,78px 96px #000,84px 96px #000,87px 96px #000,90px 96px #000,93px 96px #000,96px 96px #000,99px 96px #000,105px 96px #000,108px 96px #000,12px 99px #000,18px 99px #000,21px 99px #000,24px 99px #000,30px 99px #000,36px 99px #000,45px 99px #000,48px 99px #000,57px 99px #000,60px 99px #000,69px 99px #000,75px 99px #000,87px 99px #000,96px 99px #000,102px 99px #000,105px 99px #000,108px 99px #000,12px 102px #000,18px 102px #000,21px 102px #000,24px 102px #000,30px 102px #000,36px 102px #000,39px 102px #000,48px 102px #000,51px 102px #000,54px 102px #000,72px 102px #000,81px 102px #000,90px 102px #000,93px 102px #000,102px 102px #000,12px 105px #000,30px 105px #000,42px 105px #000,45px 105px #000,48px 105px #000,51px 105px #000,54px 105px #000,60px 105px #000,72px 105px #000,75px 105px #000,87px 105px #000,96px 105px #000,102px 105px #000,12px 108px #000,15px 108px #000,18px 108px #000,21px 108px #000,24px 108px #000,27px 108px #000,30px 108px #000,36px 108px #000,48px 108px #000,63px 108px #000,66px 108px #000,78px 108px #000,81px 108px #000,84px 108px #000,93px 108px #000,105px 108px #000;outline:none;z-index:4}\n#player{background:linear-gradient(#fff,#fff) right 17px top 20px/123px 123px no-repeat,linear-gradient(#ffcc53,#ffcc53)}\n#player::before{background:linear-gradient(#fff,#fff) right 15px top 18px/123px 123px no-repeat,linear-gradient(115deg,#362237,#211d32 76%)}\n:lang(zh) #player>button::before{content:'掃碼參戰';font:700 16px/1.3 system-ui}\n:lang(zh) #player>.profile::before{content:'一起擊敗 Dario';font:850 22px/1.35 system-ui;letter-spacing:0}\n:lang(zh) #player>.profile::after{content:'用 ChatGPT 帳號登入';font-weight:600}\n:lang(zh) #player>.profile{gap:8px;padding-top:15px}\n:lang(zh) #player>button.primary,:lang(zh) #player>button.secondary{top:27px}\n",
+        "shutdown": true,
+        "restart_when_active": true,
+        "webpage_control_level": 0,
+        "reroute_audio": true
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536870912,
+      "name": "Endless Raid",
+      "uuid": "a5441b57-cffa-4539-8540-5f56141ed363",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Live game + QR",
+            "source_uuid": "8a130dba-76e9-4e01-af9b-6c3ac386b952",
+            "id": 1,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "align": 0,
+            "pos": {
+              "x": 640,
+              "y": 360
+            },
+            "pos_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_ref": {
+              "x": 1280,
+              "y": 720
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1280,
+              "y": 720
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_bottom": 0,
+            "crop_right": 0,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {},
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {},
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "transitions": [],
+  "quick_transitions": [],
+  "saved_projectors": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type2": 0
+  },
+  "modules": {},
+  "resolution": {
+    "x": 1280,
+    "y": 720
+  },
+  "migration_resolution": {
+    "x": 1280,
+    "y": 720
+  },
+  "version": 2
+}

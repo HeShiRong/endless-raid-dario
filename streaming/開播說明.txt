@@ -1,0 +1,21 @@
+Endless Raid  |  Mac × Twitch
+
+場景會從正式網站載入即時戰況。Preview.png 是預覽圖，匯入時只需選 Endless-Raid-OBS.json。
+遊戲網址 https://endless-raid.true-spool-8420.chatgpt.site/
+
+一、安裝並登入
+在蘋果選單「關於這台 Mac」查看晶片及 macOS 版本。至 https://obsproject.com/download 下載 OBS Studio。M 系列選 Apple Silicon，Intel 選 Intel。現行版本需 macOS 13 或更新版。
+打開 .dmg，把 OBS 拖入「應用程式」並開啟。若出現自動設定精靈，可選擇串流優先、1280 × 720、30 FPS，並連結 Twitch。若已跳過精靈，在 OBS「設定」→「串流」選 Twitch →「連結帳號」，自己完成登入及驗證。
+這個場景不需要擷取螢幕、相機或麥克風。請勿分享實況金鑰、密碼或驗證碼。
+
+二、匯入並預覽
+在 Mac 螢幕最上方的 OBS 選單點「場景群組」→「匯入場景群組」（Scene Collection → Import）。把 Endless-Raid-OBS.json 拖進匯入視窗，勾選並匯入。回到「場景群組」選「Endless Raid - Twitch」。
+預覽應有正在移動的像素角色、上方血條及右下角參戰 QR Code。確認「來源」只有 Live game + QR，並確認混音器沒有收進麥克風或電腦音訊。可以用手機相機掃碼核對。直播端不用登入遊戲。
+若畫面未填滿，選取 Live game + QR，按右鍵選「變形」（Transform）→「符合螢幕」（Fit to Screen）。若畫面空白，在來源上按右鍵選「屬性」，重新整理目前頁面的快取。
+若場景匯入失敗，可新建空白場景，在「來源」按＋選「瀏覽器」，輸入上方遊戲網址，寬 1280、高 720。再用「圖片」加入 Join-Raid.png，保持正方形，縮放後放到畫面右下角。請再次檢查混音器。
+
+三、邀請觀眾
+在 Twitch 的「創作者儀表板」→「實況管理工具」編輯標題與分類。Twitch.txt 內有英文標題、頻道介紹和中英文聊天室邀請文。
+回 OBS 按「開始串流」，在 Twitch 確認畫面上線。把邀請文與連結貼到聊天室並置頂，也可以把遊戲連結放在頻道的「關於」面板。Twitch 影片內的網址無法直接點擊。
+觀眾需掃碼或開連結，再用 ChatGPT 帳號登入才能參戰。戰報會顯示玩家自訂的公開暱稱與技能名，請留意直播內容。
+直播期間保持 Mac 連網、供電且不進入睡眠。結束時在 OBS 按「停止串流」，在 Twitch 確認直播結束。關閉 OBS 不影響遊戲網站。

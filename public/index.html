@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#100f1c" />
+    <meta property="og:title" content="Endless Raid · The battle against Dario" />
+    <meta property="og:description" content="One shared pixel battlefield. 1,001 heroes to take down Dario. Then he returns stronger." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content="https://endless-raid.true-spool-8420.chatgpt.site/art/raid.jpg" />
+    <meta property="og:image:alt" content="Heroes surrounding Dario in the pixel-art battlefield of Endless Raid" />
+    <meta property="og:type" content="website" />
+    <title>Endless Raid｜無盡討伐</title>
+    <meta name="description" content="召喚你的勇者，集結夥伴擊敗兩階段的 Dario。" />
+    <link rel="icon" href="/art/crest.svg" />
+    <link rel="preload" href="/font/fusion-tw.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/font/press.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/art/sakura.png" as="image" />
+    <link rel="preload" href="/art/dario.webp" as="image" />
+    <link rel="preload" href="/art/heroes.png" as="image" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body>
+    <a id="sign-out" target="_top" hidden href="/signout-with-chatgpt?return_to=%2F">Sign out</a>
+    <header class="topbar">
+      <div class="brand">
+        <img src="/art/crest.svg" alt="" width="48" height="48" />
+        <h1 aria-label="Endless Raid"><span>ENDLESS</span> <strong>RAID</strong></h1>
+        <div id="status" class="live" title="戰場連線中"><b></b><span>LIVE</span></div>
+      </div>
+      <nav aria-label="戰場工具">
+        <button class="guide-btn" data-open="guide" aria-label="戰場指南">
+          <i data-icon="book"></i><span><span data-en="Guide">戰場指南</span></span>
+        </button>
+        <div class="divider"></div>
+        <button class="square lang" id="language" title="English" aria-label="Switch to English">EN</button>
+        <button class="square" id="sound" aria-label="開啟音效" title="開啟音效" aria-pressed="false">
+          <i data-icon="mute"></i>
+        </button>
+        <button class="square" id="fullscreen" aria-label="進入全螢幕" title="進入全螢幕">
+          <i data-icon="expand"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="arena" aria-label="即時戰場">
+        <canvas id="world" aria-label="Dario 與勇者們的即時戰鬥"></canvas>
+        <div class="gauge">
+          <div class="boss-name">
+            <span class="deco"></span><i data-icon="demon"></i>
+            <h2>Dario</h2>
+            <strong id="phase">第一階段</strong>
+            <span class="deco"></span>
+          </div>
+          <div class="meter" role="meter" aria-label="魔王生命值" aria-valuemin="0" aria-valuemax="10000000">
+            <div class="track">
+              <div class="lag" id="lag"></div>
+              <div id="blood" class="blood"></div>
+              <div class="steps"></div>
+            </div>
+            <span class="gem"></span><span class="gem"></span>
+            <div class="hp">
+              <span id="hp">—</span><span class="slash">/</span><span id="max">10,000,000</span>
+            </div>
+          </div>
+          <button id="goal" data-open="goal">
+            <span id="mood">輕蔑</span><i data-icon="party"></i><span id="living">存活玩家</span
+            ><b id="tally">0 / 1,001</b><i data-icon="right"></i>
+          </button>
+        </div>
+        <div id="result" role="status" hidden>
+          <div class="fanfare"><i data-icon="star"></i><strong></strong><i data-icon="star"></i></div>
+          <span></span>
+        </div>
+        <div id="hover" hidden></div>
+        <div id="effect" aria-live="polite"></div>
+        <button id="back" hidden>
+          <i data-icon="target"></i><span data-en="Back to Dario">返回魔王視角</span>
+        </button>
+      </section>
+      <section class="hud" aria-label="戰場資訊">
+        <div class="panels">
+          <article class="card group">
+            <div class="card-heading">
+              <h2><i data-icon="party"></i><span data-en="Party">參戰勇者</span></h2>
+              <span class="number"><b id="count">—</b><span data-en="">人</span></span>
+            </div>
+            <div class="detail">
+              <span><span data-en="Players">玩家</span> <b id="players">0</b></span
+              ><em></em><span><span data-en="Guards">守衛</span> <b id="guards">12</b></span>
+            </div>
+            <button id="milestone" data-open="skills" aria-label="合擊里程碑">
+              <div class="condition">
+                <span><span data-en="Next">下次合擊</span></span
+                ><span class="skill-title"><i data-icon="bolt"></i><strong id="skill">天雷降臨</strong></span
+                ><span class="fraction" id="fraction"></span>
+              </div>
+              <div class="progress"><div id="charge"></div></div>
+            </button>
+          </article>
+          <article class="card journal">
+            <div class="card-heading">
+              <h2><i data-icon="scroll"></i><span data-en="Live log">即時戰報</span></h2>
+              <button class="all" data-open="log">
+                <span data-en="View all">全部戰報</span><i data-icon="right"></i>
+              </button>
+            </div>
+            <ol class="events" id="latest"></ol>
+          </article>
+          <article class="card player" id="player">
+            <div class="profile">
+              <button class="avatar" id="avatar" aria-label="召喚勇者" data-open="join">
+                <i data-icon="mystery"></i>
+              </button>
+              <div class="info">
+                <h2><span data-en="My hero">我的勇者</span></h2>
+                <p><span data-en="Join to summon a hero">登入後隨機生成專屬勇者</span></p>
+              </div>
+            </div>
+            <button class="primary" id="join" data-open="join">
+              <img src="/art/openai.svg" width="23" height="23" alt="OpenAI" /><span data-en="Join raid"
+                >登入參戰</span
+              >
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <div id="notice" role="status"></div>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <div class="dialog-top">
+        <h2 id="modal-title"></h2>
+        <button class="close" id="close" aria-label="關閉"><i data-icon="close"></i></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
